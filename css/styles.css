@@ -107,6 +107,7 @@ header {
         Référence pour le dégradé:
             https://la-cascade.io/les-degrades-css/
     */
+  background-image: linear-gradient(160deg, #c62828 0%, #c62828 50%,#f44336 50%, #f44336 100%);
 }
 
 .bouton2 {
@@ -128,6 +129,25 @@ header {
         Référence pour l'arrière-plan multiple :
             https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Backgrounds_and_Borders/Utiliser_plusieurs_arri%C3%A8re-plans
     */
+  background-image:
+    url(../images/nageur.svg),
+    url(../images/ombrelle.svg), 
+    linear-gradient(#a7cedd, #265488);
+  
+  background-position:
+    5% 50%,
+    95% 50%;
+
+  background-size:
+    50px 50px,
+    50px 50px,
+    auto auto;
+  
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    no-repeat;
+  ;
 }
 
 .bouton2 span {
